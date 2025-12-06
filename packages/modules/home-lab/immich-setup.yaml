@@ -1,0 +1,16 @@
+# Homelab module
+# Container orchestration and homelab services
+
+description: Homelab server tools and container management
+
+packages:
+  # Container management
+  - docker
+  - docker-compose
+  - portainer
+
+  # Monitoring
+  - uptime-kuma
+
+conflicts: []
+post_install_hook: "scripts/setup-immich.sh"

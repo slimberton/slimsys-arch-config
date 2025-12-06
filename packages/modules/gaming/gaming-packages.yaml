@@ -1,0 +1,14 @@
+# Gaming packages and tools
+# Everything needed for gaming on Linux
+
+description: Gaming packages and tools for Linux gaming
+
+packages:
+  - steam # Steam gaming platform
+  - gamescope # Gaming compositor
+  - mangohud # Performance overlay
+  - gamemode # Optimize system for gaming
+  - protonup-qt # Proton version manager
+
+conflicts: []
+post_install_hook: ""
